@@ -40,5 +40,5 @@ class ExampleTest < MicroTest::Test
 end
 ```
 
-The mixin technique is a bit heavier, but is a small price to pay for asynchronous test run capability.
+The mixin technique is a bit heavier, but its a small price to pay for asynchronous test run capability.
 
