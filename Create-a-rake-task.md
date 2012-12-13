@@ -20,7 +20,7 @@ task :test do
     require path
   end
 
-  require File.join(`bundle show micro_test`, "lib", "micro_test", "formatters" "mt")
+  require File.join(`bundle show micro_test`.strip, "lib", "micro_test", "formatters" "mt")
   MicroTest::Runner.new(MicroTest::Formatter.new).run
 end
 ```
