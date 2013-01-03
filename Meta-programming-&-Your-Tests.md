@@ -30,7 +30,7 @@ class ExampleTest < MicroTest::Test
   end
 
   before do
-    self.class.send :include, Helper
+    self.class.send(:include, Helper) unless is_a?(Helper)
   end
 
   test "less than or equal to 10" do
