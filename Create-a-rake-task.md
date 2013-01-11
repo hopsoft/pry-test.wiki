@@ -16,11 +16,11 @@ Setup the Rake task like this.
 # Rakefile
 desc "Run the tests."
 task :test do
-  Dir[File.join(File.dirname(__FILE__), "test", "**", "*.rb")].each do |path|
+  Dir[File.join(File.dirname(__FILE__), "test/**/*.rb")].each do |path|
     require path
   end
 
-  require File.join(`bundle show micro_test`.strip, "lib", "micro_test", "formatters" "mt")
+  require File.join(`bundle show micro_test`.strip, "lib/micro_test/formatters/mt")
   MicroTest::Runner.new(MicroTest::Formatter.new).run
 end
 ```
