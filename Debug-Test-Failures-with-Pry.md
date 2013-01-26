@@ -1,5 +1,5 @@
 <br />
-**MicroTest** resists the feature bloat of complex assertion and expectation libraries and instead focuses on a new workflow. In fact, Pry integration is a key feature designed to change the way you think about testing.
+**MicroTest** resists the feature bloat of complex assertion and expectation libraries and instead focuses on a new workflow. Pry integration is a key feature designed to change the way you think about testing.
 
 ## Whip your test suite into shape faster
 
