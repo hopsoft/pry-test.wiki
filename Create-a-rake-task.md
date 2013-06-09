@@ -4,6 +4,6 @@ Creating a Rake task to run tests is pretty simple. Create a Rakefile that looks
 require "bundler/gem_tasks"
 
 task :test do
-  puts `bundle exec mt`
+  exec "bundle exec mt"
 end
 ```
