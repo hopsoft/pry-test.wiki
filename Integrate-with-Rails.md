@@ -1,6 +1,6 @@
-Including MicroTest in your Rails application requires two steps.
+## Quick Start
 
-1. Install the gem in your Gemfile
+#### 1. Install the gem in your Gemfile
 
 ```ruby
 group :test do
@@ -8,18 +8,20 @@ group :test do
 end
 ```
 
-2. Create a `test` folder with the file `test_helper.rb`
+#### 2. Modify `test/test_helper.rb`
 
 ```ruby
 ENV["RAILS_ENV"] = "test"
-require File.expand_path('../../config/environment', __FILE__)
-require 'micro_test'
+require_relative "../config/environment"
+ActiveRecord::Base.logger = Logger.new("/dev/null") # optional
 ```
 
-Now you can add your tests in the appropriate subdirectories under test. For example, if you have a Person model that you wish to test, you could have the following in `test/models/person_test.rb`:
+#### 3. Write some tests
+
+Now you can add your tests in the appropriate subdirectories under test. For example, if you have a Person model that you wish to test, you could have the following in `test/unit/person_test.rb`:
 
 ```ruby
-require File.expand_path('../../test_helper', __FILE__)
+require_relative "../test_helper"
 
 class PersonTest < MicroTest::Test
   test ".initialize" do
