@@ -30,3 +30,33 @@ class PersonTest < MicroTest::Test
   end
 end
 ```
+
+## Async test setup
+
+#### 1. Add db helper methods to `test/test_helper.rb`
+
+```ruby
+def reconnect
+  return if Thread.current == Thread.main
+  ActiveRecord::Base.connection.reconnect!
+end
+
+def disconnect
+  return if Thread.current == Thread.main
+  ActiveRecord::Base.connection.close
+end
+```
+
+#### 2. Update `before` and `after` hooks in all tests
+
+```ruby
+class PersonTest < MicroTest::Test
+  before do
+    reconnect
+  end
+
+  after do
+    disconnect
+  end
+end
+```
