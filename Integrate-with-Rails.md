@@ -20,7 +20,7 @@ ActiveRecord::Base.logger = Logger.new("/dev/null") # optional
 
 #### 3. Write some tests
 
-Now you can add your tests in the appropriate subdirectories under test. For example, if you have a Person model that you wish to test, you could have the following in `test/unit/person_test.rb`:
+Add your tests in the appropriate subdirectories. For example, if you have a Person model that needs testing, you should create something like this.
 
 ```ruby
 # test/unit/person_test.rb
