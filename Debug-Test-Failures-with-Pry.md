@@ -14,7 +14,7 @@ I'm not sure about you, but my workflow with other test frameworks goes somethin
 1. If I still can't figure it out, add `binding.pry` in a couple of spots and start debugging.
    
 The last few steps can be quite time consuming.
-**MicroTest** with `--pry` skips these steps and starts the debugging process immediately.
+**MicroTest** with `--pry` skips these steps and starts the debugging process immediately upon test failure.
 
 Here's a simple demo. http://showterm.io/a1553dc907392ea8bec53#fast
 
