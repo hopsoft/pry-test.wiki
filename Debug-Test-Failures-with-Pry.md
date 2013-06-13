@@ -42,7 +42,7 @@ For guaranteed compatibility, you must remove all Pry related gems (other than p
 
 The Pry workflow only starts a pry session on assertion failures.
 Unhandled exceptions will kill the test run. 
-This is intentional and designed to force developers into cleaning up broken tests.
+This is intentional and designed to force developers to clean up broken tests.
 
 ### pry-rescue
 
