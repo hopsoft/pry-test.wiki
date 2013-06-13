@@ -18,27 +18,37 @@ class ExampleTest < MicroTest::Test
 end
 ```
 
-Instead you need to mix-in helper functionality into each individual test wrapper like so.
+Instead you need to create helper functionality outside of the test like so.
+
+```ruby
+class Helper
+  attr_reader :test
+
+  def initialize(test)
+    @test = test
+  end
+
+  def my_helper_method(num)
+    test.assert num <= 10
+  end
+end
+```
+
+Then integrate it into your tests.
 
 ```ruby
 class ExampleTest < MicroTest::Test
 
-  module Helper
-    def my_helper_method(num)
-      assert num <= 10
-    end
-  end
-
   before do
-    self.class.send(:include, Helper) unless is_a?(Helper)
+    @helper = Helper.new(self)
   end
 
   test "less than or equal to 10" do
-    10.times { |i| my_helper_method(i) }
+    10.times { |i| @helper.my_helper_method(i) }
   end
 
 end
 ```
 
-The mixin technique is a bit heavier, but its a small price to pay for asynchronous test run capability.
+The mixin technique is certainly heavier, but its a small price to pay for asynchronous test run capability.
 
