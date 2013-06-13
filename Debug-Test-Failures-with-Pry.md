@@ -29,7 +29,7 @@ When these gems get of sync they can cause problems for MicroTest's Pry workflow
 Fortunately there is an easy solution to ensure they are always in sync.
 
 Simply update your Gemfile so it **only** requires the pry-stack_explorer gem.
-This will ensure that the correct version of pry is installed.
+This will ensure that the correct version of pry gets installed.
 
 ```ruby
 # Gemfile
