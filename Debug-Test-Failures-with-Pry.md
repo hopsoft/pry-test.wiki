@@ -39,4 +39,19 @@ The Pry workflow only starts a pry session on assertion failures.
 Unhandled exceptions will kill the test run. 
 This is intentional and designed to force developers into cleaning up broken tests.
 
+If you would rather drop into a pry session when unhandled exceptions occur, run your tests with [pry-rescue](https://github.com/ConradIrwin/pry-rescue).
+
+Simply add pry-rescue to your Gemfile.
+
+```ruby
+gem "pry-stack_explorer"
+gem "pry-rescue"
+```
+
+Then run your tests with this command.
+
+```
+bundle exec rescue $(bundle show micro_test)/bin/mt --pry /path/to/test/dir
+```
+
 ### Happy testing!
