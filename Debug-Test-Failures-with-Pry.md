@@ -10,18 +10,24 @@ Pry testing has a dependency on the following gems.
 * pry-stack_explorer
 
 When these gems get of sync they can cause problems for MicroTest's Pry workflow.
-Fortunately there is an easy solution to ensure they are always in sync.
 
-Simply update your Gemfile so it **only** requires the pry-stack_explorer gem.
-This will ensure that the correct version of pry gets installed.
+Fortunately there's an easy solution to ensure they are always in sync.
+Simply update your Gemfile so pry and pry-stack_explorer do not specify a version.
+This will ensure that the correct version of pry is installed.
 
 ```ruby
 # Gemfile
-# gem "pry" No need to specify the pry gem
+gem "pry"
 gem "pry-stack_explorer"
 ```
 
-Finally, you may need to run your tests using `bundle exec`
+Then update your gems.
+
+```shell
+bundle update
+```
+
+Finally, run tests with bundler.
 
 ```shell
 bundle exec mt --pry /path/to/test/dir
@@ -30,7 +36,7 @@ bundle exec mt --pry /path/to/test/dir
 ## Gem conflicts
 
 Some gems, such as pry-exception_explorer can cause problems with the Pry workflow.
-For guaranteed compatibility, you must remove all Pry related gems (other than pry-stack_explorer) in your Gemfile. As noted above.
+For guaranteed compatibility, you must remove all Pry related gems (other than pry & pry-stack_explorer) in your Gemfile. As noted above.
 
 ## Unhandled exceptions
 
