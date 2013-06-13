@@ -17,3 +17,30 @@ The last few steps can be quite time consuming.
 **MicroTest** with `--pry` skips these steps and starts the debugging process immediately.
 
 Here's a simple demo. http://showterm.io/a1553dc907392ea8bec53#fast
+
+## Gemfile considerations
+
+Pry testing has a dependency on the following gems.
+
+* pry
+* pry-stack_explorer
+
+When these gems get of sync they can cause problems for MicroTest's Pry workflow.
+Fortunately there is an easy solution to ensure they are always in sync.
+
+Simply update your Gemfile so it **only** requires the pry-stack_explorer gem.
+This will ensure that the correct version of pry is installed.
+
+```ruby
+# Gemfile
+# gem "pry" No need to specify the pry gem
+gem "pry-stack_explorer"
+```
+
+Finally, you may need to run your tests using `bundle exec`
+
+```
+bundle exec mt --pry /path/to/test/dir
+```
+
+### Happy testing!
