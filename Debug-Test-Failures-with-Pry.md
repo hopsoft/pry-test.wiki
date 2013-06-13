@@ -24,7 +24,7 @@ gem "pry-stack_explorer"
 
 Finally, you may need to run your tests using `bundle exec`
 
-```
+```shell
 bundle exec mt --pry /path/to/test/dir
 ```
 
@@ -39,6 +39,8 @@ The Pry workflow only starts a pry session on assertion failures.
 Unhandled exceptions will kill the test run. 
 This is intentional and designed to force developers into cleaning up broken tests.
 
+### pry-rescue
+
 If you would rather drop into a pry session when unhandled exceptions occur, run your tests with [pry-rescue](https://github.com/ConradIrwin/pry-rescue).
 
 Simply add pry-rescue to your Gemfile.
@@ -50,7 +52,7 @@ gem "pry-rescue"
 
 Then run your tests with this command.
 
-```
+```shell
 bundle exec rescue $(bundle show micro_test)/bin/mt --pry /path/to/test/dir
 ```
 
