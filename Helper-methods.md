@@ -2,7 +2,7 @@ If you use meta programming techniques in your tests, MicroTest can be a bit con
 
 MicroTest wraps each individual test method inside a class. This is how it supports asynchronous test runs.
 
-But it means that helper methods implemented like the example below will not work.
+But... this design means that helper methods implemented like this will not work.
 
 ```ruby
 class ExampleTest < MicroTest::Test
