@@ -1,6 +1,5 @@
 <br />
 Pry integration is a key feature designed to change the way you think about testing.
-
 Here's a simple demo. http://showterm.io/a1553dc907392ea8bec53#fast
 
 ## Gemfile considerations
