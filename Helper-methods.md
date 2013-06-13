@@ -7,12 +7,12 @@ But... this design means that helper methods implemented like this will not work
 ```ruby
 class ExampleTest < MicroTest::Test
 
-  def my_helper_method(num)
+  def verify_number(num)
     assert num <= 10
   end
 
   test "less than or equal to 10" do
-    10.times { |i| my_helper_method(i) }
+    10.times { |i| verify_number(i) }
   end
 
 end
@@ -28,7 +28,7 @@ class Helper
     @test = test
   end
 
-  def my_helper_method(num)
+  def verify_number(num)
     test.assert num <= 10
   end
 end
@@ -44,7 +44,7 @@ class ExampleTest < MicroTest::Test
   end
 
   test "less than or equal to 10" do
-    10.times { |i| @helper.my_helper_method(i) }
+    10.times { |i| @helper.verify_number(i) }
   end
 
 end
