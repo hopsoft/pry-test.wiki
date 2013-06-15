@@ -1,4 +1,5 @@
 * [Debug Test Failures with Pry](wiki/Debug-Test-Failures-with-Pry)
+* [Running tests asynchronously](wiki/Running-tests-asynchronously)
 * [Helper methods & meta-programming](wiki/Helper-methods)
 * [Create a Rake Task to Run Tests](wiki/Create-a-rake-task)
 * [Integrate with your Rails application](wiki/Integrate-with-Rails)
