@@ -1,6 +1,6 @@
 To run your tests in parallel, simply pass the async flag to the runner.
 
-```shell
+```sh
 mt --async /path/to/test/dir
 ```
 
