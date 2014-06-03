@@ -38,27 +38,4 @@ bundle exec mt --pry /path/to/test/dir
 Some gems, such as pry-exception_explorer can cause problems with the Pry workflow.
 For guaranteed compatibility, you must remove all Pry related gems (other than pry & pry-stack_explorer) in your Gemfile. As noted above.
 
-## Unhandled exceptions
-
-The Pry workflow only starts a pry session on assertion failures.
-Unhandled exceptions will kill the test run. 
-This is intentional and designed to force developers to clean up broken tests.
-
-### pry-rescue
-
-If you would rather drop into a pry session when unhandled exceptions occur, run your tests with [pry-rescue](https://github.com/ConradIrwin/pry-rescue).
-
-Simply add pry-rescue to your Gemfile.
-
-```ruby
-gem "pry-stack_explorer"
-gem "pry-rescue"
-```
-
-Then run your tests with this command.
-
-```shell
-bundle exec rescue $(bundle show micro_test)/bin/mt --pry /path/to/test/dir
-```
-
 ### Happy testing!
