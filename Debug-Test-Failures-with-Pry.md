@@ -9,7 +9,7 @@ Pry testing has a dependency on the following gems.
 * pry
 * pry-stack_explorer
 
-When these gems get of sync they can cause problems for MicroTest's Pry workflow.
+When these gems get out of sync they can cause problems for MicroTest's Pry workflow.
 
 Fortunately there's an easy solution to ensure they are always in sync.
 Simply update your Gemfile so pry and pry-stack_explorer do not specify a version.
