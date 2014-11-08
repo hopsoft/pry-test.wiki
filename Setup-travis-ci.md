@@ -3,11 +3,14 @@
 Create a Rakefile at the root of your project that looks something like this.
 
 ```ruby
-task :default => [:test]
+# Rakefile
+require "bundler/gem_tasks"
 
 task :test do
   exec "bundle exec mt"
 end
+
+task :default => :test
 ```
 
-Follow the [instructions](http://about.travis-ci.org/docs/user/getting-started/) on the Travis CI site for the remaining configuration.
+Follow the [instructions](http://docs.travis-ci.com/user/languages/ruby/) on the Travis CI site for the remaining configuration.
