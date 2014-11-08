@@ -1,4 +1,4 @@
-Creating a Rake task to run tests is pretty simple. Create a Rakefile that looks something like this.
+Creating a Rake task to run tests is pretty simple. Just update your Rakefile to look something like this.
 
 ```ruby
 require "bundler/gem_tasks"
