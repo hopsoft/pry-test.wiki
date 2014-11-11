@@ -1,6 +1,20 @@
-<br />
-Pry integration is a key feature designed to change the way you think about testing.
-Here's a simple demo. http://showterm.io/a1553dc907392ea8bec53#fast
+Pry integration is a key feature designed to change the way you test.
+
+For best results, remove all pry related gems from your `Gemfile`.
+This can be challenging, but it helps foster a discipline of thorough testing by forcing all debugging to take place  via the test suite.
+
+Be sure to run tests using the pry flag.
+
+```sh
+mt --pry /path/to/test/dir
+```
+
+This will drop you into a pry session on test failures.
+You can also add `pry` statements to the code being tested without needing to declare a pry dependency in your `Gemfile`. 
+
+_If you absolutely need the ability to pry outside of the test suite... continue reading._
+
+---
 
 ## Gemfile considerations
 
