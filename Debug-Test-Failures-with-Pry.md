@@ -41,10 +41,10 @@ Then update your gems.
 bundle update
 ```
 
-Finally, run tests with bundler.
+Finally, run the tests.
 
 ```shell
-bundle exec mt --pry /path/to/test/dir
+mt --pry /path/to/test/dir
 ```
 
 ## Gem conflicts
