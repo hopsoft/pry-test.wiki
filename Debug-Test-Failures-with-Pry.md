@@ -50,6 +50,6 @@ bundle exec mt --pry /path/to/test/dir
 ## Gem conflicts
 
 Some gems, such as pry-exception_explorer can cause problems with the Pry workflow.
-For guaranteed compatibility, you must remove all Pry related gems (other than pry & pry-stack_explorer) in your Gemfile. As noted above.
+For guaranteed compatibility, remove all Pry related gems other than pry & pry-stack_explorer in your Gemfile. As noted above.
 
 ### Happy testing!
