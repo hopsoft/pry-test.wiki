@@ -1,11 +1,11 @@
-If you use meta programming techniques in your tests, MicroTest can be a bit confusing until you understand what's going on.
+If you use meta programming techniques in your tests, PryTest can be a bit confusing until you understand what's going on.
 
-MicroTest wraps each individual test method inside a class. This is how it supports asynchronous test runs.
+PryTest wraps each individual test method inside a class. This is how it supports asynchronous test runs.
 
 But... this design means that helper methods implemented like this will not work.
 
 ```ruby
-class ExampleTest < MicroTest::Test
+class ExampleTest < PryTest::Test
 
   def verify_number(num)
     assert num <= 10
@@ -37,7 +37,7 @@ end
 Then integrate it into your tests.
 
 ```ruby
-class ExampleTest < MicroTest::Test
+class ExampleTest < PryTest::Test
 
   before do
     @helper = Helper.new(self)
