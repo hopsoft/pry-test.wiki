@@ -6,7 +6,7 @@ This can be challenging, but it helps foster a discipline of thorough testing by
 Be sure to run tests using the pry flag.
 
 ```sh
-mt --pry /path/to/test/dir
+pry-test /path/to/test/dir
 ```
 
 This will drop you into a pry session on test failures.
@@ -23,7 +23,7 @@ Pry testing has a dependency on the following gems.
 * pry
 * pry-stack_explorer
 
-When these gems get out of sync they can cause problems for MicroTest's Pry workflow.
+When these gems get out of sync they can cause problems for PryTest's workflow.
 
 Fortunately there's an easy solution to ensure they are always in sync.
 Simply update your Gemfile so pry and pry-stack_explorer do not specify a version.
@@ -44,7 +44,7 @@ bundle update
 Finally, run the tests.
 
 ```shell
-mt --pry /path/to/test/dir
+pry-test /path/to/test/dir
 ```
 
 ## Gem conflicts
