@@ -1,13 +1,13 @@
-#### How to setup [Travis CI](https://travis-ci.org/) integration with MicroTest.
+#### How to setup [Travis CI](https://travis-ci.org/) integration with PryTest.
 
-Create a Rakefile at the root of your project that looks something like this.
+Create a Rakefile at the root of your project that looks like this.
 
 ```ruby
 # Rakefile
 require "bundler/gem_tasks"
 
 task :test do
-  exec "bundle exec mt"
+  exec "bundle exec pry-test --disable-pry"
 end
 
 task :default => :test
