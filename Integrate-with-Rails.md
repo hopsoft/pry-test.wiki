@@ -1,11 +1,11 @@
 ## Quick Start
 
-#### 1. Add MicroTest to your Gemfile
+#### 1. Add PryTest to your Gemfile
 
 ```ruby
 # Gemfile
 group :test do
-  gem 'micro_test'
+  gem 'pry-test'
 end
 ```
 
@@ -25,7 +25,7 @@ Add your tests in the appropriate subdirectories. For example, if you have a Per
 # test/unit/person_test.rb
 require_relative "../test_helper"
 
-class PersonTest < MicroTest::Test
+class PersonTest < PryTest::Test
   test ".initialize" do
     person = Person.new(:name => "Gary Busey")
     assert person.name == "Gary Busey"
@@ -67,7 +67,7 @@ end
 
 ```ruby
 # test/unit/person_test.rb
-class PersonTest < MicroTest::Test
+class PersonTest < PryTest::Test
   before do
     reconnect
   end
