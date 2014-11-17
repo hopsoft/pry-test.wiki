@@ -1,16 +1,16 @@
 To run your tests in parallel, simply pass the async flag to the runner.
 
 ```sh
-mt --async /path/to/test/dir
+pry-test --async /path/to/test/dir
 ```
 
 Remember to protect any shared state just as you would in any multi-threaded program.
-MicroTest provides a way for you do this via synchronize blocks. Here's an example.
+PryTest provides a way for you do this via synchronize blocks. Here's an example.
 
 ```ruby
 shared_data = {}
 
-class TestStuff < MicroTest::Test
+class TestStuff < PryTest::Test
   
   test "mutate data foobar" do
     synchronize do
