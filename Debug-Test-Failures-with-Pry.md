@@ -49,7 +49,7 @@ pry-test /path/to/test/dir
 
 ## Gem conflicts
 
-Some gems, such as pry-exception_explorer can cause problems with the Pry workflow.
+Some gems, such as pry-exception_explorer can cause problems with PryTest's workflow.
 For guaranteed compatibility, remove all Pry related gems other than pry & pry-stack_explorer in your Gemfile. As noted above.
 
 ### Happy testing!
