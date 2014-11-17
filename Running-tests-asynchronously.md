@@ -19,7 +19,7 @@ class TestStuff < PryTest::Test
     end
   end
 
-  test "mutate data boobaz" do
+  test "mutate data foobaz" do
     synchronize do
       shared_data[:foo] = :baz
       assert shared_data[:foo] == :baz
