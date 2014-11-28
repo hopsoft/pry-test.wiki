@@ -1,55 +1,25 @@
 Pry integration is a key feature designed to change the way you test.
+Pry-test starts a pry session on test failures & exceptions.
 
-For best results, remove all pry related gems from your `Gemfile`.
-This can be challenging, but it helps foster a discipline of thorough testing by forcing all debugging to take place  via the test suite.
+> We've found that automatically dropping into a pry session on test failure has sped up our development workflow. Our team loves it. 
 
-Be sure to run tests using the pry flag.
+## Setup
 
-```sh
-pry-test /path/to/test/dir
-```
-
-This will drop you into a pry session on test failures.
-You can also add `pry` statements to the code being tested without needing to declare a pry dependency in your `Gemfile`. 
-
-_If you absolutely need the ability to pry outside of the test suite... continue reading._
-
----
-
-## Gemfile considerations
-
-Pry testing has a dependency on the following gems.
-
-* pry
-* pry-stack_explorer
-
-When these gems get out of sync they can cause problems for PryTest's workflow.
-
-Fortunately there's an easy solution to ensure they are always in sync.
-Simply update your Gemfile so pry and pry-stack_explorer do not specify a version.
-This will ensure that the correct version of pry is installed.
+Add the following lines to your Gemfile.
 
 ```ruby
-# Gemfile
 gem "pry"
 gem "pry-stack_explorer"
+gem "pry-rescue"
 ```
 
-Then update your gems.
+Then run your tests with bundle exec.
 
-```shell
-bundle update
-```
-
-Finally, run the tests.
-
-```shell
-pry-test /path/to/test/dir
+```sh
+bundle exec pry-test /path/to/test/dir
 ```
 
 ## Gem conflicts
 
-Some gems, such as pry-exception_explorer can cause problems with PryTest's workflow.
-For guaranteed compatibility, remove all Pry related gems other than pry & pry-stack_explorer in your Gemfile. As noted above.
-
-### Happy testing!
+Some pry related gems, like pry-exception_explorer can cause problems with PryTest's workflow.
+For guaranteed compatibility, remove all pry related gems from your Gemfile (other than the gems listed above).
