@@ -11,6 +11,7 @@ Add the following lines to your Gemfile.
 gem "pry"
 gem "pry-stack_explorer"
 gem "pry-rescue"
+gem "pry-byebug"
 ```
 
 Then run your tests with bundle exec.
